@@ -37,7 +37,9 @@ function convertTextToHTML() {
     `
     outputDiv.textContent = htmlText;
 document.getElementById('reset').addEventListener('click', function() {
-      location.reload();
+  const userConfirm = confirm("clear HTML?");
+  if (userConfirm) {
+      location.reload();}
     });
 }
 
