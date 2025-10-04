@@ -1,0 +1,20 @@
+{
+  "name": "text-to-html-converter",
+  "version": "1.0.0",
+  "description": "A simple web application to convert plain text into HTML format.",
+  "main": "src/scripts/app.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "text",
+    "html",
+    "converter",
+    "web"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  }
+}
